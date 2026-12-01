@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="昊宇辰科技专注农用机器人研发与制造，为现代农业提供智能化装备与服务。">
+  <title>昊宇辰科技 | 智能农业机器人</title>
+  <style>
+    :root { --ink:#102a43; --green:#087443; --lime:#dff4e8; --sky:#e9f3fb; --gold:#e4a11b; --line:#dce6e2; --muted:#5e7285; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:#f4f7f5; font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif; line-height:1.65; }
+    a { color:inherit; text-decoration:none; }
+    button,input,select,textarea { font:inherit; }
+    .wrap { width:min(1180px,calc(100% - 40px)); margin:auto; }
+    .topline { background:var(--ink); color:#d8e5ec; font-size:13px; }
+    .topline .wrap { min-height:34px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .topline a { color:white; font-weight:700; }
+    .site-head { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+    .site-head .wrap { height:84px; display:flex; align-items:center; justify-content:space-between; gap:26px; }
+    .brand { display:flex; align-items:center; gap:13px; min-width:226px; }
+    .brand img { width:54px; height:54px; object-fit:contain; mix-blend-mode:multiply; }
+    .brand-name { display:block; font-size:21px; font-weight:800; line-height:1.05; }
+    .brand-sub { display:block; margin-top:5px; color:var(--green); font-size:11px; font-weight:700; letter-spacing:1.5px; }
+    .nav { display:flex; align-items:center; gap:28px; font-size:15px; font-weight:700; }
+    .nav a { padding:8px 0; border-bottom:2px solid transparent; }
+    .nav a:hover { color:var(--green); border-color:var(--green); }
+    .nav-cta { background:var(--green); color:white; padding:10px 17px; border:0; cursor:pointer; font-weight:800; }
+    .hero { background:var(--ink); color:white; overflow:hidden; }
+    .hero .wrap { min-height:520px; display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:46px; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; color:#a6e5c2; font-size:13px; font-weight:800; letter-spacing:1.2px; }
+    .eyebrow:before { content:""; width:28px; height:2px; background:#58cd91; }
+    h1 { font-size:clamp(42px,5vw,68px); line-height:1.12; letter-spacing:0; margin:19px 0; }
+    .hero p { max-width:600px; margin:0; color:#c9d8df; font-size:18px; }
+    .hero-actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:34px; }
+    .button { border:1px solid transparent; padding:13px 22px; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; }
+    .button.primary { background:#32b86b; color:#072117; }
+    .button.secondary { border-color:#8ca7b3; color:white; background:transparent; }
+    .button:hover { transform:translateY(-2px); }
+    .hero-art { align-self:stretch; position:relative; display:grid; place-items:center; }
+    .hero-art:before { content:""; position:absolute; width:430px; height:430px; border:1px solid #3c5c6d; border-radius:50%; }
+    .hero-art:after { content:""; position:absolute; width:340px; height:340px; border:1px solid #214759; border-radius:50%; }
+    .logo-panel { position:relative; z-index:1; width:min(360px,85%); padding:22px; background:white; box-shadow:18px 18px 0 #0b5b39; }
+    .logo-panel img { display:block; width:100%; aspect-ratio:1/1; object-fit:contain; }
+    .logo-note { position:absolute; z-index:2; bottom:65px; left:0; background:var(--gold); color:#302000; padding:10px 15px; font-size:13px; font-weight:800; }
+    .quickbar { background:white; border-bottom:1px solid var(--line); }
+    .quickbar .wrap { display:grid; grid-template-columns:repeat(3,1fr); }
+    .quickbar div { padding:22px 25px; border-right:1px solid var(--line); font-size:14px; }
+    .quickbar div:last-child { border:0; }
+    .quickbar b { display:block; font-size:18px; color:var(--green); }
+    section { padding:88px 0; }
+    .section-kicker { color:var(--green); font-size:13px; font-weight:800; letter-spacing:1.2px; }
+    h2 { font-size:clamp(29px,3.5vw,43px); line-height:1.2; margin:7px 0 15px; }
+    .lead { max-width:640px; color:var(--muted); margin:0; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:36px; }
+    .text-link { color:var(--green); font-weight:800; border-bottom:1px solid var(--green); padding-bottom:2px; white-space:nowrap; }
+    .solutions { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .solution { min-height:245px; border:1px solid var(--line); padding:25px; background:white; position:relative; overflow:hidden; }
+    .solution:nth-child(2) { background:var(--lime); }
+    .solution:nth-child(3) { background:var(--sky); }
+    .solution:nth-child(4) { background:#fff3d7; }
+    .solution-no { color:var(--green); font-size:13px; font-weight:800; }
+    .solution h3 { font-size:22px; margin:44px 0 8px; }
+    .solution p { color:var(--muted); font-size:14px; margin:0; }
+    .solution .mark { position:absolute; right:-2px; bottom:-18px; color:rgba(16,42,67,.12); font-size:105px; font-weight:900; line-height:1; }
+    .products-band { background:white; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .product-grid { display:grid; grid-template-columns:1.1fr 1fr 1fr; gap:16px; }
+    .product { border:1px solid var(--line); background:#fff; padding:26px; min-height:280px; display:flex; flex-direction:column; }
+    .product.featured { background:var(--ink); color:white; }
+    .product .tag { width:max-content; border:1px solid currentColor; padding:3px 9px; font-size:12px; font-weight:800; color:var(--green); }
+    .featured .tag { color:#9ae0b6; }
+    .product h3 { margin:33px 0 7px; font-size:25px; line-height:1.3; }
+    .product p { margin:0; color:var(--muted); font-size:14px; }
+    .featured p { color:#c6d5dd; }
+    .product-footer { margin-top:auto; padding-top:22px; display:flex; justify-content:space-between; align-items:center; font-weight:800; }
+    .product-footer span { color:var(--green); font-size:22px; }
+    .featured .product-footer span { color:#6bd498; }
+    .data-panel { background:#e5f4eb; }
+    .data-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:16px; }
+    .statement { background:var(--green); color:white; padding:34px; min-height:296px; display:flex; flex-direction:column; justify-content:space-between; }
+    .statement h3 { font-size:28px; line-height:1.3; margin:0; }
+    .statement p { margin:0; color:#d2fae0; }
+    .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .stat { padding:28px; background:white; border:1px solid #cfe4d7; }
+    .stat b { display:block; font-size:39px; line-height:1; color:var(--green); margin-bottom:10px; }
+    .stat span { color:var(--muted); font-size:14px; }
+    .knowledge { display:grid; grid-template-columns:1.2fr .8fr; gap:40px; }
+    .article { border-top:1px solid var(--line); padding:21px 0; display:grid; grid-template-columns:110px 1fr auto; gap:18px; align-items:center; }
+    .article time { color:var(--green); font-size:14px; font-weight:800; }
+    .article h3 { font-size:18px; margin:0; }
+    .article p { color:var(--muted); margin:5px 0 0; font-size:14px; }
+    .article a { color:var(--green); font-weight:800; }
+    .contact-card { padding:30px; background:var(--ink); color:white; }
+    .contact-card h3 { margin:0 0 14px; font-size:27px; }
+    .contact-card p { color:#c3d0d7; margin:0 0 24px; }
+    .phone { display:block; font-size:27px; color:#75df9d; font-weight:900; margin-bottom:5px; }
+    .contact-card small { color:#b5c7d0; }
+    .contact-section { background:white; border-top:1px solid var(--line); }
+    .contact-layout { display:grid; grid-template-columns:.8fr 1.2fr; gap:48px; }
+    .address { border-top:3px solid var(--green); padding-top:20px; }
+    .address p { margin:5px 0; color:var(--muted); }
+    form { display:grid; grid-template-columns:repeat(2,1fr); gap:15px; }
+    label { font-size:13px; font-weight:800; display:grid; gap:7px; }
+    input,select,textarea { width:100%; border:1px solid #bfd0c6; padding:12px; background:#fbfdfc; color:var(--ink); border-radius:0; }
+    textarea { min-height:110px; resize:vertical; }
+    .wide { grid-column:1/-1; }
+    .form-note { color:var(--muted); font-size:12px; }
+    .site-footer { background:#071d2c; color:#d6e0e5; padding:50px 0 22px; }
+    .footer-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:30px; }
+    .footer-logo { display:flex; gap:12px; align-items:center; color:white; font-size:21px; font-weight:900; }
+    .footer-logo img { width:54px; height:54px; object-fit:contain; mix-blend-mode:screen; background:white; }
+    .site-footer h4 { color:white; margin:0 0 10px; }
+    .site-footer p,.site-footer li { color:#a9bec8; font-size:14px; margin:5px 0; list-style:none; }
+    .copyright { border-top:1px solid #254052; margin-top:30px; padding-top:18px; font-size:12px; color:#97adb8; }
+    .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#063a25; color:white; padding:13px 18px; font-weight:800; box-shadow:0 8px 30px rgba(0,0,0,.25); display:none; z-index:20; }
+    .toast.show { display:block; }
+    @media (max-width:900px) { .nav { gap:14px; } .hero .wrap { grid-template-columns:1fr; padding:60px 0; } .hero-art { min-height:330px; } .solutions { grid-template-columns:repeat(2,1fr); } .product-grid,.data-grid,.knowledge,.contact-layout { grid-template-columns:1fr; } .site-head .wrap { height:auto; min-height:76px; padding:10px 0; } .nav { display:none; } }
+    @media (max-width:560px) { .wrap { width:min(100% - 28px,1180px); } .topline .wrap { padding:8px 0; align-items:start; flex-direction:column; gap:2px; } .quickbar .wrap,.solutions,.stats,.footer-grid,form { grid-template-columns:1fr; } .quickbar div { border-right:0; border-bottom:1px solid var(--line); } section { padding:58px 0; } .hero .wrap { min-height:610px; } .hero-art:before { width:310px; height:310px; } .hero-art:after { width:240px; height:240px; } .article { grid-template-columns:1fr; gap:7px; } .article a { display:none; } .section-head { align-items:start; flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="wrap"><span>智能农业装备解决方案服务商</span><span>销售咨询：<a href="tel:4008889999">400-888-9999</a></span></div></div>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="昊宇辰科技首页"><img src="assets/haoyuchen-logo.png" alt="昊宇辰科技 Logo"><span><span class="brand-name">昊宇辰科技</span><span class="brand-sub">HAOYUCHEN TECHNOLOGY</span></span></a>
+      <nav class="nav" aria-label="主导航"><a href="#solutions">解决方案</a><a href="#products">产品装备</a><a href="#knowledge">技术知识</a><a href="#contact">联系我们</a><button class="nav-cta" type="button" data-scroll="#contact">预约演示</button></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero"><div class="wrap"><div><div class="eyebrow">SMART AGRICULTURE</div><h1>让每一亩土地<br>更懂得生长</h1><p>开封市昊宇辰科技有限公司，专注农用机器人研发与制造，以稳定可靠的智能装备服务规模农场、农业合作社与现代农业项目。</p><div class="hero-actions"><a class="button primary" href="#products">浏览产品装备</a><button class="button secondary" type="button" data-scroll="#contact">获取方案与报价</button></div></div><div class="hero-art" aria-label="昊宇辰科技品牌标识"><div class="logo-panel"><img src="assets/haoyuchen-logo.png" alt="昊宇辰科技农用机器人标识"></div><div class="logo-note">农机智能化 · 绿色生产力</div></div></div></section>
+    <div class="quickbar"><div class="wrap"><div><b>01</b>研发制造一体化</div><div><b>04</b>覆盖作业关键环节</div><div><b>7 × 24</b>技术服务响应</div></div></div>
+    <section id="solutions"><div class="wrap"><div class="section-head"><div><div class="section-kicker">APPLICATION SCENARIOS</div><h2>面向田间的全流程解决方案</h2><p class="lead">从播种到植保，围绕效率、精度与可持续生产，为不同规模的农业经营主体提供装备组合。</p></div><a class="text-link" href="#contact">咨询适配方案</a></div><div class="solutions"><article class="solution"><div class="solution-no">01 / SEEDING</div><h3>精准播种</h3><p>智能规划、稳定下种、可追溯作业记录。</p><div class="mark">01</div></article><article class="solution"><div class="solution-no">02 / FERTILIZING</div><h3>变量施肥</h3><p>按地块差异调控用量，让投入更有效。</p><div class="mark">02</div></article><article class="solution"><div class="solution-no">03 / HARVESTING</div><h3>智能收获</h3><p>提升收获效率，降低损耗与人工依赖。</p><div class="mark">03</div></article><article class="solution"><div class="solution-no">04 / PROTECTION</div><h3>精准植保</h3><p>面向大田与复杂地形的安全、精准作业。</p><div class="mark">04</div></article></div></div></section>
+    <section class="products-band" id="products"><div class="wrap"><div class="section-head"><div><div class="section-kicker">EQUIPMENT PORTFOLIO</div><h2>围绕真实作业需求设计装备</h2></div><a class="text-link" href="#contact">获取产品资料</a></div><div class="product-grid"><article class="product featured"><span class="tag">核心产品</span><h3>智能播种机器人 A100</h3><p>自动路径规划与播种参数控制，适配规模化大田作业。</p><div class="product-footer"><span>01</span><a href="#contact">了解详情</a></div></article><article class="product"><span class="tag">变量作业</span><h3>精准施肥机器人 C300</h3><p>支持处方作业与用量调控，帮助农业经营者提升投入产出比。</p><div class="product-footer"><span>02</span><a href="#contact">咨询配置</a></div></article><article class="product"><span class="tag">智能植保</span><h3>植保作业系统 F600</h3><p>结合路线规划与作业管理，为安全高效植保提供支持。</p><div class="product-footer"><span>03</span><a href="#contact">预约演示</a></div></article></div></div></section>
+    <section class="data-panel"><div class="wrap"><div class="data-grid"><div class="statement"><div><div class="section-kicker" style="color:#b7efd0">WHY HAOYUCHEN</div><h3>用可落地的技术，服务真正的农业生产。</h3></div><p>以产品可靠性和现场适应性为基础，持续完善从研发、制造到技术服务的闭环。</p></div><div class="stats"><div class="stat"><b>4</b><span>覆盖播种、施肥、收获、植保四大作业环节</span></div><div class="stat"><b>100%</b><span>面向田间需求的研发与产品迭代</span></div><div class="stat"><b>1 对 1</b><span>根据地块与作物情况提供设备建议</span></div><div class="stat"><b>全天候</b><span>提供使用、维护与技术响应支持</span></div></div></div></div></section>
+    <section id="knowledge"><div class="wrap"><div class="knowledge"><div><div class="section-kicker">KNOWLEDGE CENTER</div><h2>技术知识与应用参考</h2><p class="lead">把田间经验转化为看得懂、能落地的操作与决策信息。</p><article class="article"><time>2026.07</time><div><h3>如何根据作物与地块规模选择播种装备</h3><p>从作业宽度、精度、续航与维护成本出发，建立选型判断。</p></div><a href="#contact">咨询</a></article><article class="article"><time>2026.07</time><div><h3>变量施肥如何帮助农场优化投入</h3><p>按需施用，让肥料投入与土壤条件更匹配。</p></div><a href="#contact">咨询</a></article><article class="article"><time>2026.06</time><div><h3>智能植保作业的安全管理要点</h3><p>从作业前检查到记录管理，确保每次作业安全可追溯。</p></div><a href="#contact">咨询</a></article></div><aside class="contact-card"><h3>需要产品资料？</h3><p>留下您的作物、面积与作业需求，我们将为您建议适合的装备方案。</p><a class="phone" href="tel:4008889999">400-888-9999</a><small>周一至周六 09:00 - 18:00</small><div style="margin-top:28px"><button class="button primary" type="button" data-scroll="#contact">填写咨询需求</button></div></aside></div></div></section>
+    <section class="contact-section" id="contact"><div class="wrap"><div class="contact-layout"><div><div class="section-kicker">CONTACT HAOYUCHEN</div><h2>获取专属农业机器人方案</h2><p class="lead">填写需求后，我们会安排人员与您沟通适配方案、配置建议与演示安排。</p><div class="address"><p><strong>服务热线</strong></p><p><a class="phone" style="color:var(--green)" href="tel:4008889999">400-888-9999</a></p><p><strong>公司地址</strong></p><p>河南省开封市高新技术开发区</p><p><strong>电子邮箱</strong></p><p>info@hauyucn.com</p></div></div><form id="lead-form"><label>您的姓名<input required name="name" placeholder="请输入姓名"></label><label>联系电话<input required name="phone" inputmode="tel" placeholder="请输入电话"></label><label>单位 / 农场名称<input name="organization" placeholder="选填"></label><label>关注的作业环节<select name="interest"><option value="播种">播种</option><option value="施肥">施肥</option><option value="收获">收获</option><option value="植保">植保</option><option value="综合方案">综合方案</option></select></label><label class="wide">您的需求<textarea name="message" placeholder="例如：作物类型、作业面积、计划采购时间等"></textarea></label><div class="wide"><button class="button primary" type="submit">提交咨询需求</button><p class="form-note">提交后将提示已收到。本页为网站展示版本，暂未连接真实业务系统。</p></div></form></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><div class="footer-logo"><img src="assets/haoyuchen-logo.png" alt="昊宇辰科技 Logo"><span>昊宇辰科技</span></div><p>专注农用机器人研发与制造，以智能装备推动现代农业生产方式升级。</p></div><div><h4>业务方向</h4><ul><li>智能播种装备</li><li>精准施肥装备</li><li>智能收获装备</li><li>精准植保系统</li></ul></div><div><h4>联系咨询</h4><p>销售热线：400-888-9999</p><p>邮箱：info@hauyucn.com</p><p>地址：河南省开封市高新技术开发区</p></div></div><div class="copyright">© 2026 开封市昊宇辰科技有限公司 · 版权所有</div></div></footer>
+  <div class="toast" role="status">已收到您的咨询需求，我们会尽快联系您。</div>
+  <script>document.querySelectorAll('[data-scroll]').forEach(function(button){button.addEventListener('click',function(){document.querySelector(button.dataset.scroll).scrollIntoView({behavior:'smooth'});});});document.getElementById('lead-form').addEventListener('submit',function(event){event.preventDefault();var toast=document.querySelector('.toast');toast.classList.add('show');event.currentTarget.reset();window.setTimeout(function(){toast.classList.remove('show');},3500);});</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+﻿node_modules/
+.codex-config/
+*.log
+.env
+.env.local
+*.local.*
+
+# 大图片文件
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# 本地工具缓存与凭据（禁止上传）
+.codex/
+__pycache__/
